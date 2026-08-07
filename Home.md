@@ -43,7 +43,7 @@ Use this when input may be either `codeList` or `codeListSet`.
 ```typescript
 import { DocumentLoader, CodeListDocument, CodeListSetDocument } from "opencodelist-ts";
 
-const jsonText = await fs.promises.readFile("input.json", "utf8");
+const jsonText = await fs.promises.readFile("codelist.json", "utf8");
 const doc = DocumentLoader.load(jsonText);
 
 if (doc instanceof CodeListDocument) {
@@ -148,11 +148,11 @@ import { PropertyNames, TypeConsts } from "opencodelist-ts/dictionaries";
 import { readFile, writeFile } from "node:fs/promises";
 import { DocumentLoader, CodeListDocument } from "opencodelist-ts";
 
-const input = await readFile("./test/assets/codelist.json", "utf8");
+const input = await readFile("./codelist.json", "utf8");
 const doc = DocumentLoader.load(input);
 
 if (doc instanceof CodeListDocument) {
   const output = doc.serialize(false, { pretty: true, indent: 2 });
-  await writeFile("./output.codelist.json", output, "utf8");
+  await writeFile("./codelist.new.json", output, "utf8");
 }
 ```
