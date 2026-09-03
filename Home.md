@@ -28,7 +28,7 @@ import {
   CodeListDocument,
   CodeListSetDocument,
   DocumentLoader
-} from "@openpotato/opencodelist-ts";
+} from "@stuebersystems/opencodelist-ts";
 ```
 
 ### Load an existing document
@@ -83,7 +83,7 @@ For example:
 ```ts
 import {
   StringColumn
-} from "@openpotato/opencodelist-ts/models";
+} from "@stuebersystems/opencodelist-ts/models";
 
 const column = new StringColumn();
 column.id = "code";
