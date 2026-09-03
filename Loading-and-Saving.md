@@ -9,7 +9,7 @@ For a code list:
 ```ts
 import {
   CodeListDocument
-} from "@openpotato/opencodelist-ts";
+} from "@stuebersystems/opencodelist-ts";
 
 const document = await CodeListDocument.load("countries.json");
 ```
@@ -19,7 +19,7 @@ For a code list set:
 ```ts
 import {
   CodeListSetDocument
-} from "@openpotato/opencodelist-ts";
+} from "@stuebersystems/opencodelist-ts";
 
 const document = await CodeListSetDocument.load("catalog.json");
 ```
