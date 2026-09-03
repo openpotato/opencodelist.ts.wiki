@@ -4,7 +4,7 @@ This is a TypeScript/JavaScript library for parsing and building OpenCodeList do
 
 ## Installation
 
-**opencodelist-ts** is is available on [npm](https://www.npmjs.com/package/opencodelist-ts) and can be installed via npm:
+**opencodelist-ts** is is available on [npm](https://www.npmjs.com/package/@stuebersystems/opencodelist-ts) and can be installed via npm:
 
 ``` sh
 npm install opencodelist-ts
