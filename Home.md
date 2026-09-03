@@ -123,7 +123,6 @@ try {
 + [[Columns]]
 + [[Rows]]
 + [[Keys and Foreign Keys]]
-+ [[Code List Sets]]
 + [[Package Exports]]
 
 ## Standards
