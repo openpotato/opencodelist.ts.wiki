@@ -10,7 +10,6 @@
 + [[Columns]]
 + [[Rows]]
 + [[Keys and Foreign Keys]]
-+ [[Code List Sets]]
 
 ### Advanced Topics
 
