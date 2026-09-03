@@ -91,5 +91,3 @@ A code list set uses `codeListSet` instead of `codeList`.
 ## Parser errors
 
 Invalid JSON, an invalid root structure, or a document that cannot be mapped to the OpenCodeList object model causes a parser error.
-
-Keep parser errors separate from semantic validation. A document can be syntactically parseable while still violating semantic OpenCodeList rules.
