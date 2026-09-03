@@ -1,6 +1,6 @@
 ### opencodelist-ts
 
-- [[Home]]
++ [[Home]]
 + [[Documents]]
 + [[Loading and Saving]]
 
