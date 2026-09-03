@@ -17,37 +17,107 @@ Install the package from npm:
 npm install @stuebersystems/opencodelist-ts
 ```
 
-Then import the APIs you need:
+## Quick Start
+
+### Imports
+
+Most applications can import the public API directly from the package root:
 
 ```ts
 import {
   CodeListDocument,
   CodeListSetDocument,
-  CodeListLoader
+  DocumentLoader
 } from "@openpotato/opencodelist-ts";
 ```
 
-The package also provides dedicated subpath exports:
+### Load an existing document
+
+Use `DocumentLoader` when the JSON input may contain either a code list document or a code list set document.
 
 ```ts
-import {
-  Column,
-  StringColumn,
-  IntegerColumn,
-  Row
-} from "@stuebersystems/opencodelist-ts/models";
+const document = await DocumentLoader.load("countries.json");
 ```
 
+If the document type is already known, use the corresponding document class.
+
+```ts
+const document = await CodeListDocument.load("countries.json");
+```
+
+or:
+
+```ts
+const document = await CodeListSetDocument.load("catalog.json");
+```
+
+### Build a code list
+
+A code list document contains metadata, columns, keys, optional foreign keys, and rows.
+
+Conceptually:
+
+```ts
+const document = new CodeListDocument();
+
+// Configure identification metadata.
+// Add columns.
+// Add one or more keys.
+// Add rows.
+
+await document.save("countries.json");
+```
+
+The model collections are available directly from the document and are described in the following pages:
+
++ [[Columns]]
++ [[Keys and Foreign Keys]]
++ [[Rows]]
+
+### Work with the object model
+
+The TypeScript API uses model classes rather than exposing raw JSON objects as its primary abstraction.
+
+For example:
+
 ```ts
 import {
-  PropertyNames,
-  TypeConsts
-} from "@stuebersystems/opencodelist-ts/dictionaries";
+  StringColumn
+} from "@openpotato/opencodelist-ts/models";
+
+const column = new StringColumn();
+column.id = "code";
+column.name = "Code";
+```
+
+The actual JSON representation is produced when the document is serialized.
+
+### Save a document
+
+Save to a file:
+
+```ts
+await document.save("countries.json");
+```
+
+For metadata-only output, use the corresponding meta-only serialization functionality exposed by the document API.
+
+See [[Loading and Saving]] for more details.
+
+### Error handling
+
+Malformed input or an unsupported OpenCodeList document structure results in a parser error.
+
+```ts
+try {
+  const document = await CodeListDocument.load("countries.json");
+} catch (error) {
+  console.error(error);
+}
 ```
 
 ## Wiki contents
 
-+ [[Getting Started]]
 + [[Documents]]
 + [[Loading and Saving]]
 + [[Metadata and Annotations]]
