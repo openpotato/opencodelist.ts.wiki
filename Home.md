@@ -131,7 +131,7 @@ try {
 
 + [OpenCodeList specification](https://openpotato.github.io/opencodelist/en/)
 
-## Related projects
+## Releases
 
 + [opencodelist-ts on npm](https://www.npmjs.com/package/@stuebersystems/opencodelist-ts)
 + [Changelog](https://github.com/openpotato/opencodelist.ts/blob/develop/CHANGELOG.md)
