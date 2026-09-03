@@ -2,12 +2,11 @@
 
 **opencodelist-ts** is a TypeScript library for parsing, building, modifying, and serializing [OpenCodeList](https://openpotato.github.io/opencodelist/en/) documents.
 
-The library provides an object model for both OpenCodeList document types:
-
-+ **Code list documents** containing metadata, column definitions, keys, foreign keys, and data rows.
-+ **Code list set documents** containing metadata and references to external code lists or code list sets.
-
-The package targets modern Node.js environments and ships JavaScript bundles together with TypeScript declarations.
++ Supports [Node.js](https://nodejs.org/) 22+.
++ Supports OpenCodeList version `0.4.x.`.
++ Includes document classes for code list and code list set documents.
++ Provides parser/loader APIs and JSON serialization helpers.
++ Ships ESM (ECMAScript Modules), CJS (CommonJS), and TypeScript declarations.
 
 ## Installation
 
