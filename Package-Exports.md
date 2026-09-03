@@ -67,34 +67,3 @@ import {
 ```
 
 CommonJS consumers can use the corresponding package entry point through `require`.
-
-## Tree shaking
-
-The package declares itself side-effect free.
-
-Consumers should import from the narrowest public entry point that matches their needs. This helps bundlers avoid including code that is not referenced.
-
-## Public API
-
-Only documented package entry points should be considered public.
-
-Avoid importing internal files from `dist` directly:
-
-```ts
-// Do not do this:
-import { Row } from "@stuebersystems/opencodelist-ts/dist/models/row.js";
-```
-
-Use:
-
-```ts
-import {
-  Row
-} from "@stuebersystems/opencodelist-ts/models";
-```
-
-instead.
-
-## Future optional features
-
-Features with additional runtime dependencies are good candidates for dedicated package subpaths so that their implementation does not become part of the main bundle unless explicitly imported.
