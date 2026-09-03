@@ -9,7 +9,7 @@ This makes it possible to build catalogs, indexes, hierarchies, or collections o
 ```ts
 import {
   CodeListSetDocument
-} from "@openpotato/opencodelist-ts";
+} from "@stuebersystems/opencodelist-ts";
 
 const document = new CodeListSetDocument();
 ```
@@ -38,7 +38,7 @@ Import them from the model subpath:
 import {
   CodeListDocumentRef,
   CodeListSetDocumentRef
-} from "@openpotato/opencodelist-ts/models";
+} from "@stuebersystems/opencodelist-ts/models";
 ```
 
 ## Code list reference
