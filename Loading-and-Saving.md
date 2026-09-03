@@ -56,9 +56,8 @@ The serializer writes the object model using the property names and data structu
 
 OpenCodeList distinguishes between a complete document and a metadata-only document.
 
-For a `CodeListDocument`, metadata-only output omits the `dataSet`.
-
-For a `CodeListSetDocument`, metadata-only output omits the `referenceSet`.
++ For a `CodeListDocument`, metadata-only output omits the `dataSet`.
++ For a `CodeListSetDocument`, metadata-only output omits the `referenceSet`.
 
 This is useful when a service needs to publish or exchange document metadata without transferring the complete code list contents.
 
