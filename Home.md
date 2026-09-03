@@ -1,6 +1,6 @@
 # OpenCodeList TypeScript
 
-`@openpotato/opencodelist-ts` is the official TypeScript library for parsing, building, modifying, and serializing [OpenCodeList](https://openpotato.github.io/opencodelist/en/) documents.
+`@stuebersystems/opencodelist-ts` is the official TypeScript library for parsing, building, modifying, and serializing [OpenCodeList](https://openpotato.github.io/opencodelist/en/) documents.
 
 The library provides an object model for both OpenCodeList document types:
 
@@ -14,7 +14,7 @@ The package targets modern Node.js environments and ships JavaScript bundles tog
 Install the package from npm:
 
 ```bash
-npm install @openpotato/opencodelist-ts
+npm install @stuebersystems/opencodelist-ts
 ```
 
 Then import the APIs you need:
@@ -35,14 +35,14 @@ import {
   StringColumn,
   IntegerColumn,
   Row
-} from "@openpotato/opencodelist-ts/models";
+} from "@stuebersystems/opencodelist-ts/models";
 ```
 
 ```ts
 import {
   PropertyNames,
   TypeConsts
-} from "@openpotato/opencodelist-ts/dictionaries";
+} from "@stuebersystems/opencodelist-ts/dictionaries";
 ```
 
 ## Wiki contents
@@ -63,5 +63,5 @@ import {
 
 ## Related projects
 
-+ [OpenCodeList.NET on NuGet](https://www.nuget.org/packages/OpenCodeList.Net/)
-+ [Changelog](https://github.com/openpotato/opencodelist.net/blob/develop/CHANGELOG.md)
++ [opencodelist-ts on npm](https://www.npmjs.com/package/@stuebersystems/opencodelist-ts)
++ [Changelog](https://github.com/openpotato/opencodelist.ts/blob/develop/CHANGELOG.md)
