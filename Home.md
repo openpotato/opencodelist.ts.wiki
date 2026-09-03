@@ -26,16 +26,16 @@ Most applications can import the public API directly from the package root:
 import {
   CodeListDocument,
   CodeListSetDocument,
-  DocumentLoader
+  CodeListLoader
 } from "@stuebersystems/opencodelist-ts";
 ```
 
 ### Load an existing document
 
-Use `DocumentLoader` when the JSON input may contain either a code list document or a code list set document.
+Use `CodeListLoader` when the JSON input may contain either a code list document or a code list set document.
 
 ```ts
-const document = await DocumentLoader.load("countries.json");
+const document = await CodeListLoader.load("countries.json");
 ```
 
 If the document type is already known, use the corresponding document class.
