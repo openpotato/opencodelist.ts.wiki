@@ -1,6 +1,6 @@
-# OpenCodeList TypeScript
+## Introduction
 
-`@stuebersystems/opencodelist-ts` is the official TypeScript library for parsing, building, modifying, and serializing [OpenCodeList](https://openpotato.github.io/opencodelist/en/) documents.
+**OpenCodeList.Ts** is a TypeScript library for parsing, building, modifying, and serializing [OpenCodeList](https://openpotato.github.io/opencodelist/en/) documents.
 
 The library provides an object model for both OpenCodeList document types:
 
